@@ -1,3 +1,8 @@
+https://www.planete-sciences.org/robot/poolzor/
+user: b*****.m*****@gmail.com
+pass: N***h**s
+
+
 2025-26 Johannes Gutenberg Team
 
 * Team Leader: Diana-Maria Feraru
